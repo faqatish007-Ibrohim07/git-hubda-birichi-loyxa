@@ -1,2 +1,1 @@
 print("msbek")
-print("salom")
